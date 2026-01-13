@@ -1,0 +1,9 @@
+{
+  "name": "Help - Zero Touch Emergency SOS",
+  "description": "An AI-powered emergency response application featuring hands-free voice triggers, real-time location sharing, and emergency contact management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
